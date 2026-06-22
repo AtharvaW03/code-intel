@@ -1,0 +1,18 @@
+repos:
+  - name: gin-gonic/gin
+    url: https://github.com/gin-gonic/gin.git
+    language: go
+    framework: go
+    local_path: repos/gin
+
+  - name: spring-petclinic/spring-petclinic-kotlin
+    url: https://github.com/spring-petclinic/spring-petclinic-kotlin.git
+    language: kotlin
+    framework: null
+    local_path: repos/spring-petclinic-kotlin
+
+  - name: sveltejs/kit
+    url: https://github.com/sveltejs/kit.git
+    language: javascript
+    framework: null
+    local_path: repos/kit
